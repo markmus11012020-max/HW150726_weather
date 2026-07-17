@@ -1,0 +1,22 @@
+# Переменные окружения
+.env
+
+# Кэш
+weather_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Виртуальное окружение
+venv/
+env/
+.venv/
+ENV/
+
+# IDE
+.idea/
+*.swp
+.DS_Store
